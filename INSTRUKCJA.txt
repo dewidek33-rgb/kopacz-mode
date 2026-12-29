@@ -1,0 +1,42 @@
+KOPACZ - mod Fabric na Minecraft 26.4 (tylko klient)
+
+UWAGA: mod NIE był jeszcze skompilowany ani uruchomiony w grze.
+Zanim użyjesz go na świecie hardcore, przetestuj go na KOPII świata
+albo na nowym świecie w trybie kreatywnym/przetrwania.
+
+A) BUDOWANIE PLIKU .JAR NA GITHUBIE (bez instalowania programów)
+ 1. Załóż darmowe konto na github.com i kliknij "New repository".
+ 2. Kliknij "uploading an existing file" i przeciągnij CAŁĄ ZAWARTOŚĆ
+    folderu kopacz (także folder .github). Kliknij "Commit changes".
+    Jeśli folder .github się nie wgrał: "Add file" > "Create new file",
+    nazwa .github/workflows/build.yml, wklej treść tego pliku, zapisz.
+ 3. Wejdź w zakładkę "Actions" > "Zbuduj moda" i poczekaj na zielony znaczek.
+ 4. Na dole strony tego uruchomienia pobierz "kopacz-mod" i rozpakuj.
+    W środku jest kopacz-1.0.0.jar.
+ Czerwony krzyżyk? Skopiuj błąd z logu i wklej go na czacie.
+
+B) INSTALACJA
+ 1. Zainstaluj Fabric Loader (0.20.1 lub nowszy) dla 26.4.
+ 2. Do folderu mods wrzuć kopacz-1.0.0.jar oraz Fabric API dla 26.4.
+
+C) UŻYCIE
+ 1. W pasku (sloty 1-9) miej łopatę, kilof, siekierę. Najeź się.
+ 2. Stań NA WIERZCHU obszaru.
+ 3. B = konsola. Popatrz wcześniej na róg i kliknij "Celownik"
+    (albo wpisz XYZ). Zrób to dla obu rogów, potem START.
+ 4. K = natychmiastowy STOP.
+ Zacznij od małego obszaru, np. 5 x 3 x 5.
+ W opcjach ustaw atakowanie na "Przytrzymaj" (nie "Przełącz").
+ Nie klikaj poza okno gry (albo F3+P wyłącza pauzę po utracie fokusu).
+
+KIEDY BOT SAM SIĘ ZATRZYMA
+ obrażenia, mniej niż 7 serc, głód, potwór w promieniu 8 kratek,
+ woda/lawa/ogień, pełny ekwipunek, brak drogi.
+
+CZEGO NIE KOPIE
+ bloków obok wody i lawy, skrzyń i innych bloków z zawartością,
+ bedrocka, bloków pod piaskiem/żwirem, bloków bez odpowiedniego
+ narzędzia. Nie stawia bloków i nie zbiera specjalnie przedmiotów.
+
+Limit obszaru: 20000 bloków. Narzędzia z wytrzymałością poniżej 20 są
+odkładane. To zabezpieczenia, a nie gwarancja przeżycia: pilnuj bota.

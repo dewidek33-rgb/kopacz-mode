@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "kopacz",
+  "version": "1.0.0",
+  "name": "Kopacz",
+  "description": "Automatycznie kopie zaznaczony obszar. B = konsola, K = stop.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.kopacz.KopaczMod"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.4 <26.5",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
